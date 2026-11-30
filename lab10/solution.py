@@ -24,3 +24,35 @@ def matrix_multiply(left, right):
     arr1 = np.asarray(left)
     arr2 = np.asarray(right)
     return (arr1 @ arr2).tolist()
+
+def transpose_matrix(matrix):
+    arr = np.asarray(matrix)
+    return arr.T.tolist()
+
+def solve_system(matrix, vector):
+    arr = np.asarray(matrix)
+    vec = np.asarray(vector)
+    x = np.linalg.solve(arr, vec)
+    x = np.round(x, 6)
+    return x.tolist()
+
+def tensor_channel_mean(tensor):
+    arr = np.asarray(tensor).mean(axis=-1)
+    return arr.tolist()
+
+def point_distance(first, second):
+    arr1 = np.asarray(first)
+    arr2 = np.asarray(second)
+    evcl = np.linalg.norm(arr1 - arr2)
+    return round(float(evcl), 6)
+
+
+
+
+
+
+
+
+
+
+    
