@@ -11,9 +11,9 @@ def vector_report(values):
             "reversed": arr[::-1].tolist()}
 
 def change_vector(values):
-    arr = np.asarray(values)
+    arr = np.asarray(values, dtype=float)
     arr_copy = arr.copy()
-    arr_copy[1:4] = 99
+    arr_copy[2:4] = 99
     arr_copy[::2] = -1
     return arr_copy.tolist()
 
