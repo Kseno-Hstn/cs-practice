@@ -10,4 +10,18 @@ def vector_report(values):
             "middle": arr[2:6].tolist(), "every_second": arr[::2].tolist(),
             "reversed": arr[::-1].tolist()}
 
+def change_vector(values):
+    arr = np.asarray(values)
+    arr_copy = arr.copy()
+    arr_copy[1:4] = 99
+    arr_copy[::2] = -1
+    return arr_copy.tolist()
 
+def cap_above(values, limit):
+    arr = np.asarray(values).copy()
+    arr[arr > limit] = limit
+    return arr.tolist()
+
+def celsius_to_fahrenheit(values):
+    arr = np.asarray(values)
+    return (arr * 9/5 + 32).tolist()
