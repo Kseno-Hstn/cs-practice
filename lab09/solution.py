@@ -6,8 +6,8 @@ def make_hours():
 
 def vector_report(values):
     arr = np.asarray(values, dtype=float)
-    return {'третий': float(arr[2]), 'последний': float(arr[-1]),
-            'срез': arr[2:6].tolist(), 'каждый второй': arr[::2].tolist(),
-            'развёрнутый вектор': arr[::-1].tolist()}
-print(vector_report(make_hours()))
-    
+    return {"third": float(arr[2]),  "last": float(arr[-1]),
+            "middle": arr[2:6].tolist(), "every_second": arr[::2].tolist(),
+            "reversed": arr[::-1].tolist()}
+
+
